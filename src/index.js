@@ -28,6 +28,14 @@ import { __ } from '@wordpress/i18n';
 
 	let image_frame;
 
+	const normalizeMediaUrl = ( url ) => {
+		try {
+			return new URL( url ).href;
+		} catch ( e ) {
+			return encodeURI( url );
+		}
+	};
+
 	// handle newly added "choose media" button
 	$(document).on( 'click', '#media-link-to-media-btn', function( e ) {
 		e.preventDefault();
@@ -38,7 +46,7 @@ import { __ } from '@wordpress/i18n';
 				multiple : false
 			}).on( 'select', function() {
 				const attachment = image_frame.state().get('selection').first().toJSON();
-				$('#wp-link-url').val( attachment.url );
+				$('#wp-link-url').val( normalizeMediaUrl( attachment.url ) );
 			});
 		}
 

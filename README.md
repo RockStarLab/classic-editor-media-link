@@ -3,7 +3,7 @@
 [![WordPress tested](https://img.shields.io/badge/WordPress-tested%20up%20to%207.1-3858e9.svg)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-5.6%2B-777bb4.svg)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-GPL--2.0%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)](readme.txt)
+[![Version](https://img.shields.io/badge/version-1.0.1-informational.svg)](readme.txt)
 
 Add a Media Library button to the default TinyMCE Classic Editor "Insert/edit link" dialog.
 
@@ -42,6 +42,10 @@ Classic Editor Media Link is a focused WordPress plugin for teams and editors wh
 This plugin is designed specifically for Classic Editor and classic TinyMCE instances. It is not intended for the Gutenberg Block Editor.
 
 ## Changelog
+
+### 1.0.1
+
+- Fixed a TinyMCE hang that could happen when inserting media links with spaces in the file URL.
 
 ### 1.0.0
 

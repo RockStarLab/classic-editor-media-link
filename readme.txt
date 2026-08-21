@@ -3,7 +3,7 @@ Contributors: RockstarLab
 Tags: classic editor, editor, media, media library, images
 Requires at least: 4.3
 Tested up to: 7.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 5.6
 License: GPL v2 or later
 
@@ -34,6 +34,9 @@ Instead of manually finding and pasting file URLs, you can now easily browse and
 1. Insert Link Dialog
 
 == Changelog ==
+
+= 1.0.1 =
+* Fixed a TinyMCE hang that could happen when inserting media links with spaces in the file URL.
 
 = 1.0.0 =
 * Initial release.

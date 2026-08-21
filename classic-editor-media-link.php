@@ -3,7 +3,7 @@
 	Plugin Name:	Classic Editor Media Link
 	Plugin URI:		https://profiles.wordpress.org/rockstarlab/
 	Description:	Plugin adds Media Library Button to the default TinyMCE (Classic Editor) Insert Link dialog
-	Version:			1.0.0
+	Version:			1.0.1
 	Author:				Dmytro Kudleichuk, RockStarLab
 	Author URI:		https://profiles.wordpress.org/rockstarlab/profile/
 	Text Domain:	classic-editor-media-link
